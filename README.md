@@ -90,6 +90,7 @@
   * 腿部训练
     * [不知道怎麼練腿？完美的腿部訓練 包含組數和次數](https://www.youtube.com/watch?v=qkYFkMb0x9M) 
   * 腹部训练
+    * [想在過年前練出腹肌？捲腹做再多也沒用，先開這兩道鎖](https://www.youtube.com/watch?v=dD6Ci63eL8M) 
     * [完美腹肌](https://www.youtube.com/shorts/iWSWASp6cks) 
     * [下腹赘肉死活减不掉？每天10分钟燃脂+虐腹，9步练出撕裂级八块腹肌](https://www.youtube.com/watch?v=F7_xSbX1O4Y) 
     * [修炼八块腹肌，仅仅卷腹就够了吗？最完整的腹肌训练计划书](https://www.youtube.com/watch?v=-16y1KVm7aE)
