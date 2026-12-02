@@ -23,6 +23,7 @@
 # 
  * [拒絕高價包裝溢價！Costco這6款最便宜的“基礎原料”，才是逆轉腦霧與修復血管壁的天然王牌！](https://www.youtube.com/watch?v=GXMOWpv22x8)
 # 引体向上
+  * [引体向上不同握法，可以锻炼背部不同肌肉部位](https://www.youtube.com/shorts/iqwgsFYjRbQ)
   * [3个动作解锁前水平！但陷入这个误区你将白费半年 街健 前水平教学](https://www.youtube.com/watch?v=uW3J26DFoTQ)
   * [街頭健身靜態動作神技 - 前水平](https://www.youtube.com/watch?v=e5iq-O_j90o)
 # 减脂,增肌
