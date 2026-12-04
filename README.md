@@ -44,6 +44,7 @@
 ## 热身训练
    * [当你的热身比训练还炫酷 这个组合技能超级炫酷训练前做一两组，再开始正式训练](https://www.youtube.com/shorts/gV4e06v3blU)
 ## 周一 胸肌训练--- 12次/组 4组  组间休息2分钟
+   * [練胸狂推100下，不如換這角度做10下，胸肌飽滿一倍！](https://www.youtube.com/watch?v=1JkHB39Mrns)
    * [练胸前 热身](https://www.youtube.com/shorts/2PnSxATrg1M)
    * [为什么你的胸肌像半成品？90%的人漏练了这3个隐藏区域，填满它直接解锁3D双开门](https://www.youtube.com/watch?v=HRYfqcMtVYc)
    * [不知道怎麼練胸嗎？完美的胸部訓練 包含組數和次數 #如何練大胸肌 #胸肌 #胸肌训练](https://www.youtube.com/watch?v=FCE_J04b6as&list=PLz-QvfgYXCAtEueLlPuUztbscPA0-yvHi&index=7)
