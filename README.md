@@ -20,6 +20,7 @@
 
 # 好看形体
   * [好看形体](https://www.youtube.com/watch?v=hXZ8I4w0WJQ)
+  * [蘇聯式自重訓練拆解](https://www.youtube.com/watch?v=Cf9uqJ2CuDk)
 # 
  * [拒絕高價包裝溢價！Costco這6款最便宜的“基礎原料”，才是逆轉腦霧與修復血管壁的天然王牌！](https://www.youtube.com/watch?v=GXMOWpv22x8)
 # 引体向上
