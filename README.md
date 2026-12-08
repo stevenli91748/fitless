@@ -94,6 +94,7 @@
   * 腿部训练
     * [不知道怎麼練腿？完美的腿部訓練 包含組數和次數](https://www.youtube.com/watch?v=qkYFkMb0x9M) 
   * 腹部训练
+    * [紧致侧腰就用这种方法](https://www.youtube.com/shorts/2AZNn36fWX8) 
     * [如何醒来就拥有平坦的小腹（睡前这样做！）](https://www.youtube.com/watch?v=POWmrHmaBt4)  
     * [想在過年前練出腹肌？捲腹做再多也沒用，先開這兩道鎖](https://www.youtube.com/watch?v=dD6Ci63eL8M) 
     * [完美腹肌](https://www.youtube.com/shorts/iWSWASp6cks) 
