@@ -28,6 +28,7 @@
   * [3个动作解锁前水平！但陷入这个误区你将白费半年 街健 前水平教学](https://www.youtube.com/watch?v=uW3J26DFoTQ)
   * [街頭健身靜態動作神技 - 前水平](https://www.youtube.com/watch?v=e5iq-O_j90o)
 # 减脂,增肌
+  * [年前暴瘦30斤的正确打开方式：不挨饿、不断碳，按这个顺序吃练，双下巴和肚腩全消失！](https://www.youtube.com/watch?v=Q_vbU5Me5u8)
   * [增肌最快的方法，其实90%的人都做错了！](https://www.youtube.com/watch?v=YbUlYOYywqU)
   * [別再亂減脂了！全網最完整的減脂教學來了](https://www.youtube.com/watch?v=xZMorc9i3KY)
   * [我练了2年，还是“脂包肌”。直到我停止做“这1件事](https://www.youtube.com/watch?v=x5O6CVYdVV0)
