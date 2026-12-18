@@ -93,6 +93,7 @@
    
 ## 周日 腿和腹部训练
   * 腿部训练
+    * [大腿变细肌肉没了，常练这几个动作](https://www.youtube.com/shorts/I8uu0hlXPqE) 
     * [不知道怎麼練腿？完美的腿部訓練 包含組數和次數](https://www.youtube.com/watch?v=qkYFkMb0x9M) 
   * 腹部训练
     * [紧致侧腰就用这种方法](https://www.youtube.com/shorts/2AZNn36fWX8) 
