@@ -18,6 +18,9 @@
 # [Lodini Rokumu健身房](https://www.youtube.com/@LodiniRokumu/shorts)
 # [铁憨憨](https://www.youtube.com/@%E9%93%81%E6%86%A8%E6%86%A8-q4f/featured)
 
+# 运动康复
+  * [运动康复](https://www.youtube.com/@%E8%9B%8B%E5%A3%B3%E5%81%A5%E5%BA%B7%E6%9D%A8%E5%B8%86/shorts)
+
 # 好看形体
   * [好看形体](https://www.youtube.com/watch?v=hXZ8I4w0WJQ)
   * [蘇聯式自重訓練拆解](https://www.youtube.com/watch?v=Cf9uqJ2CuDk)
