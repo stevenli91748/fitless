@@ -20,6 +20,7 @@
 
 # 运动康复
   * [运动康复](https://www.youtube.com/@%E8%9B%8B%E5%A3%B3%E5%81%A5%E5%BA%B7%E6%9D%A8%E5%B8%86/shorts)
+  * [十几年前差点拔掉的大牙还稳稳当当！快60岁牙龈零萎缩，老周怎么做到的【固齿健骨】](https://www.youtube.com/watch?v=0cyKw87i8vY)
 
 # 好看形体
   * [好看形体](https://www.youtube.com/watch?v=hXZ8I4w0WJQ)
