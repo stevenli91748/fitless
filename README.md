@@ -100,9 +100,11 @@
    
 ## 周日 腿和腹部训练
   * 腿部训练
+    * [一條視頻吃透倒蹬機4種練法，精準轟炸臀腿|完整臀腿訓練乾貨](https://www.youtube.com/shorts/V7OGnfKSmOw)
     * [大腿变细肌肉没了，常练这几个动作](https://www.youtube.com/shorts/I8uu0hlXPqE) 
     * [不知道怎麼練腿？完美的腿部訓練 包含組數和次數](https://www.youtube.com/watch?v=qkYFkMb0x9M) 
   * 腹部训练
+    * [腹部訓練先後順序，順序做對效果翻倍](https://www.youtube.com/shorts/TFofXkPxTOk) 
     * [紧致侧腰就用这种方法](https://www.youtube.com/shorts/2AZNn36fWX8) 
     * [如何醒来就拥有平坦的小腹（睡前这样做！）](https://www.youtube.com/watch?v=POWmrHmaBt4)  
     * [想在過年前練出腹肌？捲腹做再多也沒用，先開這兩道鎖](https://www.youtube.com/watch?v=dD6Ci63eL8M) 
